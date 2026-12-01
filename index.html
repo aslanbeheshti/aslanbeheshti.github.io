@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>شمرون — انتقال</title>
+<script>
+/* هر مسیر قدیمی (با N بزرگ یا نام مخزن قبلی) را به همان مسیر روی سایت درست ببر. */
+(function () {
+  var p = location.pathname.replace(/^\/(Noghte|Noqte)(\/|$)/i, '/');
+  if (p === '/' || p === '') p = '/';
+  location.replace('https://aslanbeheshti.github.io/noghte' + p + location.search + location.hash);
+})();
+</script>
+<style>body{font:14px/1.9 Tahoma,sans-serif;display:grid;place-items:center;height:100vh;margin:0;background:#F5F5FA;color:#1D1B32}</style>
+</head>
+<body><p>در حال انتقال…</p></body>
+</html>
